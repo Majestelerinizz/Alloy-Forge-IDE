@@ -16,7 +16,7 @@
 ![Monaco Editor](https://img.shields.io/badge/Monaco_Editor-0.52-FF542E?style=for-the-badge)
 ![Native Engines](https://img.shields.io/badge/Yerleşik_Motorlar-16%2F16_Aktif-10B981?style=for-the-badge)
 ![AI Gateway](https://img.shields.io/badge/AI_Sağlayıcı-9_%2B_OpenRouter-F59E0B?style=for-the-badge)
-![Repo Visibility](https://img.shields.io/badge/Repo-Private-E11D48?style=for-the-badge)
+![Repo Visibility](https://img.shields.io/badge/Repo-Public-10B981?style=for-the-badge)
 
 </div>
 
