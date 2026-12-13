@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-server
+dist-electron
+release
+.env
+.env.local
+.env.*.local
+*.vsix
+server/data/store.json
+*.log
+.DS_Store
